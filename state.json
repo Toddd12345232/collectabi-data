@@ -20624,8 +20624,8 @@
     37
    ],
    "name": "恋人の聖地うたづ臨海公園",
-   "raw": "未販売",
-   "status": "not_sold"
+   "raw": "’26.12/22～販売開始",
+   "status": "selling"
   },
   {
    "prefs": [
@@ -22359,6 +22359,24 @@
  "apt_specials": {
   "posts": [
    {
+    "posted": "2026-12-16",
+    "pref": "岐阜県",
+    "station": "柳津",
+    "name": "モーニング抽選くじはじめましたよ～",
+    "when": "12/20 10:00～なくなり次第終了",
+    "cond": "店内の商品を1000円ご購入毎に1枚配付",
+    "limit": "お１人様5枚迄",
+    "mail": "NG",
+    "phone": "NG",
+    "extra": [
+     "※記念きっぷ・ホルダー・ファイルを除く"
+    ],
+    "id": "a92ef94dfb",
+    "start": "2026-12-20",
+    "end": null,
+    "ended": null
+   },
+   {
     "posted": "2026-12-14",
     "pref": "沖縄県",
     "station": "豊崎",
@@ -22381,10 +22399,13 @@
     "name": "一万番突破特別記念きっぷ",
     "when": "12/16 9:30～",
     "cond": "1000円以上お買物の方に1枚",
-    "limit": "-----",
+    "limit": "----- ➡ 12/16(水)13:15より､いかなる場合もお１人様1枚迄",
     "mail": "NG",
     "phone": "NG",
-    "extra": [],
+    "extra": [
+     "※何時間も道の駅に居座る・他のお客様に声かけをする等の迷惑行為が発生しております",
+     "他の客様へのご迷惑になりますのでマナーを守って頂ければと思います"
+    ],
     "id": "60e14fa805",
     "start": "2026-12-16",
     "end": null,
@@ -64801,15 +64822,15 @@
  },
  "sources": {
   "michieki": "2026-12-15T15:12:19+00:00",
-  "apt_status": "2026-12-15T15:12:19+00:00",
-  "apt_specials": "2026-12-15T15:12:19+00:00",
-  "apt_notices": "2026-12-15T15:12:19+00:00",
+  "apt_status": "2026-12-17T01:40:06+00:00",
+  "apt_specials": "2026-12-17T01:40:06+00:00",
+  "apt_notices": "2026-12-17T01:40:06+00:00",
   "chubu": "2026-12-15T15:12:19+00:00",
   "manhole": "2026-12-15T15:12:19+00:00",
   "details": "2026-12-12T10:51:24+00:00"
  },
  "notes": [
-  "translation: 0 characters with MyMemory"
+  "translation: 696 characters with MyMemory"
  ],
  "translations": {
   "0c0c821cc1": {
@@ -70438,24 +70459,66 @@
    }
   },
   "60e14fa805": {
-   "key": "f8aae7ecd1c0",
+   "key": "756ba464cb10",
    "en": {
     "name": "Special commemorative ticket for reaching 10,000",
     "when": "16 December, 9:30 onwards",
     "cond": "One for purchases over £1000",
-    "limit": "-----"
+    "limit": "----- ➡ From 13:15 on Wednesday 16th December, limited to one ticket per person under any circumstances",
+    "extra": [
+     "* There have been instances of disruptive behaviour, such as people lingering at the roadside station for hours or approaching other customers.",
+     "I would appreciate it if you could behave appropriately, as it causes inconvenience to other guests."
+    ]
    },
    "zh-Hant": {
     "name": "突破一萬張特別紀念車票",
     "when": "12 月 16 日 9:30 起",
-    "cond": "消費滿 1000 日圓以上可獲得 1 張",
-    "limit": "-----"
+    "cond": "消費滿 1,000 日圓以上即可獲得一張",
+    "limit": "----- ➡ 從 12 月 16 日（星期三）13:15 起，無論任何情況，每人限購一張。",
+    "extra": [
+     "※有發生長時間佔據在公路休息站、向其他顧客搭訕等滋擾行為。",
+     "由於這會對其他顧客造成不便，因此希望您能遵守禮儀。"
+    ]
    },
    "ko": {
     "name": "1만 번 돌파 특별 기념 승차권",
     "when": "12/16 9:30~",
     "cond": "1,000엔 이상 구매 시 1장",
-    "limit": "-----"
+    "limit": "----- ➡ 12/16(수) 13:15부터, 어떠한 경우에도 1인 1매까지",
+    "extra": [
+     "※ 몇 시간 동안 로드스테이션에 머무르거나 다른 고객에게 말을 거는 등의 불쾌한 행위가 발생하고 있습니다.",
+     "다른 고객분들께 폐를 끼치게 되므로 예의를 지켜 주시기 바랍니다."
+    ]
+   }
+  },
+  "a92ef94dfb": {
+   "key": "d19c545df9d1",
+   "en": {
+    "name": "The morning lottery has begun!",
+    "when": "From 10:00 on 20 December until stocks last",
+    "cond": "One coupon is given for every £1000 spent on products in the store",
+    "limit": "Up to 5 per person",
+    "extra": [
+     "*Excluding commemorative tickets, holders and files"
+    ]
+   },
+   "zh-Hant": {
+    "name": "晨間抽獎活動開始囉～",
+    "when": "12 月 20 日 10:00 起，售完為止",
+    "cond": "每購買店內商品滿 1,000 日圓，即可獲得一張。",
+    "limit": "每人最多 5 張",
+    "extra": [
+     "※紀念車票、票夾、檔案夾除外"
+    ]
+   },
+   "ko": {
+    "name": "모닝 추첨이 시작되었습니다~",
+    "when": "12/20 10:00~ 소진 시 종료",
+    "cond": "매장 내 상품 1,000엔 구매 시마다 1장 증정",
+    "limit": "1인당 5장까지",
+    "extra": [
+     "※ 기념 승차권·홀더·파일 제외"
+    ]
    }
   }
  },
