@@ -22454,6 +22454,8 @@
     "mail": "NG",
     "phone": "NG",
     "extra": [
+     "→12/12～13のみの配付だったとの事",
+     "残数は2027年1/1日～なくなり次第配付（残数155枚)",
      "【配布場所】まちのコンシェルジュで提示"
     ],
     "id": "67bc032485",
@@ -64822,15 +64824,15 @@
  },
  "sources": {
   "michieki": "2026-12-15T15:12:19+00:00",
-  "apt_status": "2026-12-18T00:05:30+00:00",
-  "apt_specials": "2026-12-18T00:05:30+00:00",
-  "apt_notices": "2026-12-18T00:05:30+00:00",
+  "apt_status": "2026-12-19T00:01:39+00:00",
+  "apt_specials": "2026-12-19T00:01:39+00:00",
+  "apt_notices": "2026-12-19T00:01:39+00:00",
   "chubu": "2026-12-15T15:12:19+00:00",
   "manhole": "2026-12-15T15:12:19+00:00",
   "details": "2026-12-12T10:51:24+00:00"
  },
  "notes": [
-  "translation: 0 characters with MyMemory"
+  "translation: 387 characters with MyMemory"
  ],
  "translations": {
   "0c0c821cc1": {
@@ -70366,22 +70368,26 @@
    }
   },
   "67bc032485": {
-   "key": "5a8e38f9a59a",
+   "key": "3988df890bb1",
    "en": {
     "name": "11th Anniversary Ticket",
     "when": "From 9:00 on 12 December until sold out",
     "cond": "For those who bring a receipt for purchases made on the same day at Kyonan Rakuichi",
     "limit": "Limit of one per person",
     "extra": [
+     "→ It was said that they were only distributed on 12/12–13.",
+     "The remaining tickets will be distributed from 1 January 2027 until they run out (155 tickets remaining)",
      "[Distribution location] Presented at the Town Concierge"
     ]
    },
    "zh-Hant": {
     "name": "開校 11 週年紀念票券",
-    "when": "12 月 12 日 9:00 起，售完為止",
-    "cond": "攜帶當日在久楠樂市購買的收據者",
+    "when": "12月12日 9:00 起，售完為止",
+    "cond": "攜帶當日在久南樂市購買的收據者",
     "limit": "每人限領一張",
     "extra": [
+     "→據說只在 12 月 12 日至 13 日期間發放。",
+     "剩餘數量將從 2027 年 1 月 1 日起發放，直到售罄為止（剩餘 155 張）",
      "【發放地點】在市區的諮詢服務台出示"
     ]
    },
@@ -70391,6 +70397,8 @@
     "cond": "교난 락이치에서 당일 구매 영수증을 지참하신 분",
     "limit": "1인 1매까지",
     "extra": [
+     "→ 12/12~13에만 배포했다고 함",
+     "잔여 수량은 2027년 1월 1일부터 소진 시까지 배포(잔여 수량 155장)",
      "[배포 장소] 마을의 컨시어지에서 제시"
     ]
    }
