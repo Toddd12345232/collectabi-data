@@ -1,6 +1,8 @@
 """Polite page fetching, with an optional on-disk cache for local runs."""
+import codecs
 import hashlib
 import os
+import re
 import time
 
 import requests
@@ -12,6 +14,27 @@ MAX_RETRIES = 10  # second tries per run, so a site that is down can't use up th
 
 class FetchError(Exception):
     pass
+
+
+def declared_encoding(content, header="", default="utf-8"):
+    """The encoding the site says it uses (its header, else the page's own <meta>), else `default`.
+
+    michieki.jp went from Shift_JIS to UTF-8 in late November 2026 without changing anything else, and every page read
+    as Shift_JIS came out garbled. So what the page says now always wins over what we expect.
+    """
+    head = content[:2048].decode("ascii", errors="ignore")
+    for text in (header or "", head):
+        m = re.search(r"""charset=["']?([\w-]+)""", text, re.I)
+        if not m:
+            continue
+        name = m.group(1).lower()
+        if name in ("shift_jis", "shift-jis", "sjis", "x-sjis", "windows-31j"):
+            return "cp932"   # Windows' Shift_JIS, which also has ① and other extra characters
+        try:
+            return codecs.lookup(name).name
+        except LookupError:
+            pass
+    return default
 
 
 class Fetcher:
@@ -31,7 +54,8 @@ class Fetcher:
     def get(self, url, encoding="utf-8"):
         if self.cache_dir and os.path.exists(self._cache_path(url)):
             with open(self._cache_path(url), "rb") as f:
-                return f.read().decode(encoding, errors="replace")
+                content = f.read()
+            return content.decode(declared_encoding(content, "", encoding), errors="replace")
         try:
             res = self._request(url)
             problem = f"HTTP {res.status_code}" if res.status_code != 200 else None
@@ -51,7 +75,8 @@ class Fetcher:
         if self.cache_dir:
             with open(self._cache_path(url), "wb") as f:
                 f.write(res.content)
-        return res.content.decode(encoding, errors="replace")
+        header = getattr(res, "headers", {}).get("Content-Type", "")
+        return res.content.decode(declared_encoding(res.content, header, encoding), errors="replace")
 
     def _request(self, url):
         wait = self.delay - (time.monotonic() - self._last)

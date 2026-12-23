@@ -31,6 +31,8 @@ MAX_AGE = {"michieki": timedelta(days=6), "apt_status": timedelta(hours=20), "ap
 MIN_COUNT = {"michieki": 1150, "apt_status": 1150, "apt_specials": 100, "apt_notices": 10, "chubu": 50, "manhole": 1000}
 DETAIL_FAIL_LIMIT = 0.05
 DETAILS_PER_RUN = 200
+DETAILS_CATCH_UP = 600  # more in one run when saved pages are unreadable and have to be read again (23 Dec 2026)
+HOURS_ALARM_FROM, HOURS_EXPECTED = 200, 0.7   # normally about nine in ten station pages give opening hours
 DETAIL_MAX_AGE = timedelta(days=14)
 DETAIL_BUDGET_SECONDS = 25 * 60  # leave time in the 60-minute job for everything else
 SHORT_PAGE = 0.5  # a page with under half its previous rows is treated as broken
@@ -77,16 +79,24 @@ def _refresh_michieki(fetcher, state, now=None):
     return rows, len(rows), problems
 
 
+def _garbled(detail):
+    return bool(detail.get("yomi")) and michieki.clean_yomi(detail["yomi"]) is None
+
+
 def _refresh_details(fetcher, state, now, limit):
     """Read up to `limit` station pages, those never read first, then the oldest.
 
     michieki.jp is slow (about 3 s a page), so the 1,241 pages are spread over
-    several daily runs instead of one long one.
+    several daily runs instead of one long one. Pages saved with a garbled reading count as never read.
+    A page that can't be read keeps what we had, and enough of them are reported.
     """
     details = dict(state.get("details", {}))
     ids = [s["id"] for s in state.get("michieki", []) if not s.get("gone")]
-    due = [i for i in ids if i not in details or now - datetime.fromisoformat(details[i]["at"]) > DETAIL_MAX_AGE]
-    due.sort(key=lambda i: details.get(i, {}).get("at", ""))
+    garbled = {i for i in ids if _garbled(details.get(i, {}))}
+    if limit:
+        limit = max(limit, min(len(garbled), DETAILS_CATCH_UP))
+    due = [i for i in ids if i not in details or i in garbled or now - datetime.fromisoformat(details[i]["at"]) > DETAIL_MAX_AGE]
+    due.sort(key=lambda i: "" if i in garbled else details.get(i, {}).get("at", ""))
     started, tried, failed = time.monotonic(), 0, 0
     for sid in due[:limit]:
         if time.monotonic() - started >= DETAIL_BUDGET_SECONDS:
@@ -97,12 +107,13 @@ def _refresh_details(fetcher, state, now, limit):
         except FetchError:
             failed += 1
             continue
-        if not any(d.values()) and sid in details:  # an empty page: keep what we had
-            d = {k: details[sid].get(k) for k in ("yomi", "hours", "closed")}
+        if d is None:  # not a page we can read: keep what we had
+            failed += 1
+            continue
         details[sid] = {**d, "at": now.isoformat(timespec="seconds")}
     problems = []
     if tried >= 20 and failed / tried > DETAIL_FAIL_LIMIT:
-        problems.append(f"details: {failed} of {tried} station pages failed")
+        problems.append(f"details: {failed} of {tried} station pages failed or couldn't be read")
     return details, tried, problems
 
 
@@ -291,6 +302,12 @@ def build(fetcher, prev, now, force=frozenset(), details_per_run=None, translato
         return state, None, errors, cards
     data = derive(state, now)
     state["aptonly"] = [s["id"] for s in data["stations"] if s["id"].startswith("apt-")]
+    # The alarm for a fault like Nov-Dec 2026 (michieki.jp changed its pages and the opening hours quietly went missing): when
+    # few of the pages we did read have hours, the run fails and GitHub emails the owner. The data is still published.
+    read = [d for d in state.get("details", {}).values() if not _garbled(d)]
+    shown = sum(1 for d in read if d.get("hours"))
+    if len(read) >= HOURS_ALARM_FROM and shown < HOURS_EXPECTED * len(read):
+        errors.append(f"hours: only {shown} of {len(read)} station pages gave opening hours; has michieki.jp changed its pages?")
     return state, data, errors, cards
 
 
@@ -300,6 +317,7 @@ def derive(state, now):
     stations = []
     for b in state["michieki"]:
         d = details.get(b["id"], {})
+        d = {} if _garbled(d) else d
         st = {**{k: v for k, v in b.items() if k != "f"}, "yomi": d.get("yomi"), "hours": d.get("hours"), "closed": d.get("closed")}
         st.update({"sched": schedule(st["hours"], st["closed"]), "apt": None, "shitei": [], "cards": [], "alias": []})
         stations.append(st)
@@ -339,7 +357,7 @@ def derive(state, now):
         sp = {**p, "st": sid if sid in by_id else None}
         tr = translations.get(p["id"])
         if tr:
-            sp["tr"] = {k: v for k, v in tr.items() if k != "key"}
+            sp["tr"] = {lang: {k: translate.fix_money(v, p.get(k)) for k, v in texts.items()} for lang, texts in tr.items() if lang != "key"}
         specials.append(sp)
     for name, day in (state.get("apt_specials") or {}).get("ended", []):
         same = [s for s in specials if norm(s["station"] or "") == norm(name) and s["posted"] <= day]

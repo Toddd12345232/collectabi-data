@@ -67,6 +67,27 @@ def backend_from_env():
     return MyMemory()
 
 
+YEN = re.compile(r"([\d０-９][\d０-９,，]*)\s*円")
+FOREIGN = re.compile(r"[£$€₩]\s?(\d[\d,]*(?:\.\d+)?)")
+
+
+def fix_money(text, source):
+    """The translator sometimes turns 1000円 into "£1000" or "£10.00". Put the yen amount from the Japanese back."""
+    if isinstance(text, list):
+        return [fix_money(t, source) for t in text]
+    if not text or not FOREIGN.search(text):
+        return text
+    source = "\n".join(source) if isinstance(source, list) else source or ""
+    yen = [int(re.sub(r"[,，]", "", a)) for a in YEN.findall(source)]   # int() reads full-width digits too
+
+    def put_back(m):
+        digits = int(re.sub(r"\D", "", m.group(1)))      # £10.00 → 1000, £1000 → 1000
+        whole = int(re.sub(r"\D", "", m.group(1).split(".")[0]))
+        amount = next((n for n in (digits, whole) if n in yen), yen[0] if len(set(yen)) == 1 else whole)
+        return f"¥{amount:,}"
+    return FOREIGN.sub(put_back, text)
+
+
 def source_texts(post):
     """The Japanese worth translating. Plain OK/NG for mail and phone is shown by the app itself."""
     out = {k: post.get(k) or "" for k in FIELDS}

@@ -26,11 +26,23 @@ def parse_pref_xml(xml, pref):
     return out
 
 
+_KANA = re.compile(r"[ぁ-ゖァ-ヺー・（）()\u3000 ～〜A-Za-z0-9＆&「」\-]+")
+
+
+def clean_yomi(yomi):
+    """A station's reading, or None when it isn't kana (the page was read in the wrong encoding)."""
+    return yomi if yomi and _KANA.fullmatch(yomi) else None
+
+
 def parse_detail(page):
+    """Reading, hours and closed days, or None when this isn't a station page we can read: every one has 所在地."""
     soup = BeautifulSoup(page, "html.parser")
+    cells = soup.find_all("td")
+    if not any(td.get_text(strip=True) == "所在地" for td in cells):
+        return None
     kana = soup.find("p", class_="kana")
-    out = {"yomi": kana.get_text(strip=True) or None if kana else None, "hours": None, "closed": None}
-    for td in soup.find_all("td"):
+    out = {"yomi": clean_yomi(kana.get_text(strip=True)) if kana else None, "hours": None, "closed": None}
+    for td in cells:
         label = td.get_text(strip=True)
         key = {"営業時間": "hours", "休館日": "closed"}.get(label)
         if key and out[key] is None:
