@@ -65180,16 +65180,15 @@
  },
  "sources": {
   "michieki": "2026-12-22T02:30:13+00:00",
-  "apt_status": "2026-12-26T00:47:20+00:00",
-  "apt_specials": "2026-12-26T00:47:20+00:00",
-  "apt_notices": "2026-12-26T00:47:20+00:00",
+  "apt_status": "2026-12-27T00:17:10+00:00",
+  "apt_specials": "2026-12-27T00:17:10+00:00",
+  "apt_notices": "2026-12-27T00:17:10+00:00",
   "chubu": "2026-12-22T02:30:13+00:00",
   "manhole": "2026-12-22T02:30:13+00:00",
   "details": "2026-12-25T00:59:32+00:00"
  },
  "notes": [
-  "translation stopped: MyMemory: MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-  "translation: 0 characters with MyMemory"
+  "translation: 4422 characters with MyMemory"
  ],
  "translations": {
   "0c0c821cc1": {
@@ -70883,6 +70882,528 @@
     "limit": "1인당 5장까지",
     "extra": [
      "※ 기념 승차권·홀더·파일 제외"
+    ]
+   }
+  },
+  "bca42c4e64": {
+   "key": "8d00851b2837",
+   "en": {
+    "name": "Chinese Zodiac (Year of the Goat) Commemorative Ticket",
+    "when": "Distribution from 1/1 to 1/3 only",
+    "cond": "One for those who purchase over £500 worth of merchandise on the day",
+    "limit": "Limited to one per person",
+    "extra": [
+     "*Limited to 100 pieces per day, available while stocks last"
+    ]
+   },
+   "zh-Hant": {
+    "name": "生肖（羊年）紀念車票",
+    "when": "僅於 1 月 1 日至 1 月 3 日期間發放",
+    "cond": "當日購買商品滿 500 日圓以上者可獲得一張",
+    "limit": "每人限領一張",
+    "extra": [
+     "※每天 100 張，售完為止。"
+    ]
+   },
+   "ko": {
+    "name": "십이간지(미년) 기념 승차권",
+    "when": "1/1~1/3에만 배포",
+    "cond": "당일 굿즈 500엔 이상 구매 시 1장",
+    "limit": "1인당 1장까지",
+    "extra": [
+     "※ 매일 100장 한정, 소진 시 종료"
+    ]
+   }
+  },
+  "17b70339fb": {
+   "key": "8b92683e4230",
+   "en": {
+    "name": "Reiwa 9 New Year's Commemorative Ticket",
+    "when": "From 8:00 on 1 January until sold out",
+    "cond": "Customers who spend £1000 at the direct sales outlet",
+    "limit": "No limit on the number of copies distributed",
+    "extra": [
+     "[Distribution location] Present your receipt at the information desk",
+     "*One copy is kept at the roadside station (299 copies distributed)"
+    ]
+   },
+   "zh-Hant": {
+    "name": "令和 9 年新春紀念車票",
+    "when": "1月1日 8:00 起，售完為止",
+    "cond": "在直營店每消費 1,000 日圓的顧客",
+    "limit": "無發放數量限制",
+    "extra": [
+     "【發放地點】在服務台出示收據",
+     "※1 張在道路休息站留存（分發 299 張）"
+    ]
+   },
+   "ko": {
+    "name": "2027년 새해 기념 승차권",
+    "when": "1/1 8:00~ 매진 시 종료",
+    "cond": "직판장에서 1,000엔마다 구매하는 고객",
+    "limit": "배포 수량 제한 없음",
+    "extra": [
+     "[배포 장소] 안내소에서 영수증 제시",
+     "※ 1장은 로드스테이션에 보관(299장 배포)"
+    ]
+   }
+  },
+  "fb5ce967e4": {
+   "key": "6ad684c6e1e6",
+   "en": {
+    "name": "New Year's Special Commemorative Ticket",
+    "when": "From 9:00 on 1 January until sold out",
+    "cond": "One coupon for every £10 or more spent in the centre",
+    "limit": "One per person"
+   },
+   "zh-Hant": {
+    "name": "新春特別紀念車票",
+    "when": "1月1日 9：00 起，售完為止",
+    "cond": "館內消費滿 1,000 日圓以上可獲得 1 張",
+    "limit": "每人限領一張"
+   },
+   "ko": {
+    "name": "새해 특별 기념 승차권",
+    "when": "1/1 9:00~ 매진 시 종료",
+    "cond": "시설 내에서 1,000엔 이상 구매 시 1장",
+    "limit": "1인 1장까지"
+   }
+  },
+  "ae72c77ca7": {
+   "key": "75e9a8a5f55d",
+   "en": {
+    "name": "Ticket to commemorate the 10th anniversary of the enactment of the Rice Flour Ordinance",
+    "when": "From 10:00 on 1 January until sold out",
+    "cond": "One for customers who spend over £500, including roadside station merchandise",
+    "limit": "No limit on the number of copies distributed"
+   },
+   "zh-Hant": {
+    "name": "米粉條例制定10週年紀念車票",
+    "when": "1月1日 10:00 起，售完為止",
+    "cond": "凡購買超過 500 日圓（含公路休息站商品）即可獲得一張",
+    "limit": "發放數量無上限"
+   },
+   "ko": {
+    "name": "쌀가루 조례 제정 10주년 기념 승차권",
+    "when": "1/1 10:00~ 소진 시 종료",
+    "cond": "로드스테이션 굿즈를 포함하여 500엔 이상 구매 시 1장",
+    "limit": "배포 수량 제한 없음"
+   }
+  },
+  "dda426cd9a": {
+   "key": "a14464d21261",
+   "en": {
+    "name": "New Year's Special Ticket for 2027",
+    "when": "From 9:00 on 1 January until sold out",
+    "cond": "One lucky bag for purchases over £1000",
+    "limit": "No limit on the number of copies distributed",
+    "extra": [
+     "* If you would like to participate, please let a member of staff know."
+    ]
+   },
+   "zh-Hant": {
+    "name": "令和 9 年新春特別車票",
+    "when": "1月1日 9:00 起，售完為止",
+    "cond": "凡購買超過 1,000 日圓的福袋，即可獲得一張。",
+    "limit": "無發放數量限制",
+    "extra": [
+     "※有興趣者請向工作人員洽詢。"
+    ]
+   },
+   "ko": {
+    "name": "2027년 새해 특별 승차권",
+    "when": "1/1 9:00~ 매진 시 종료",
+    "cond": "럭키백 1,000엔 이상 구매 시 1장",
+    "limit": "배포 수량 제한 없음",
+    "extra": [
+     "※ 원하시는 분은 직원에게 말씀해 주십시오."
+    ]
+   }
+  },
+  "ab6212e224": {
+   "key": "2ca6ffb6428a",
+   "en": {
+    "name": "Special commemorative ticket for reaching 10,000",
+    "when": "From 10:00 on 1 January until sold out",
+    "cond": "One coupon is given for purchases over £10 in-store",
+    "limit": "Up to 3 per person"
+   },
+   "zh-Hant": {
+    "name": "突破一萬張特別紀念車票",
+    "when": "1月1日 10:00 起，售完為止",
+    "cond": "在店內消費滿 1,000 日圓以上即可獲得一張。",
+    "limit": "每人最多 3 張"
+   },
+   "ko": {
+    "name": "1만 번 돌파 특별 기념 승차권",
+    "when": "1/1 10:00~ 소진 시 종료",
+    "cond": "매장에서 1,000엔 이상 구매 시 1장 증정",
+    "limit": "1인당 3장까지"
+   }
+  },
+  "cb72675583": {
+   "key": "aa0ae0a4b22c",
+   "en": {
+    "name": "2027 New Year's Ticket",
+    "when": "From 9:00 on 1 January until sold out",
+    "cond": "One for every £5.00 or more spent",
+    "limit": "No limit on the number of copies distributed",
+    "phone": "Not allowed (will be posted on the website after distribution ends)",
+    "extra": [
+     "*Two tickets will be given for every £10 spent"
+    ]
+   },
+   "zh-Hant": {
+    "name": "2027年新春紀念車票",
+    "when": "1月1日 9:00 起，售完為止",
+    "cond": "每消費滿 500 日圓即可獲得一張",
+    "limit": "發放數量無限制",
+    "phone": "NG（發放結束後將在網站上公佈）",
+    "extra": [
+     "※消費滿 1,000 日圓即贈送 2 張"
+    ]
+   },
+   "ko": {
+    "name": "2027년 새해 기념 승차권",
+    "when": "1/1 9:00~ 매진 시 종료",
+    "cond": "500엔 이상 구매 시 1장",
+    "limit": "배포 수량 제한 없음",
+    "phone": "NG(배포 종료 후 홈페이지에 게시합니다)",
+    "extra": [
+     "※ 1,000엔 구매 시 2장 증정"
+    ]
+   }
+  },
+  "17eb7ae12f": {
+   "key": "17f1e4862542",
+   "en": {
+    "name": "\"Roadside Station Ramen\" Launch Commemorative Ticket",
+    "when": "From 9:00 on 1 January until sold out",
+    "cond": "One coupon for purchases over £500 in a single transaction",
+    "limit": "Limited to one per person"
+   },
+   "zh-Hant": {
+    "name": "「公路休息站拉麵」發售紀念票券",
+    "when": "1月2日 9:00 起，售完為止",
+    "cond": "單筆消費滿 500 日圓以上者可獲得一張",
+    "limit": "每人限領一張"
+   },
+   "ko": {
+    "name": "'로드스테이션 라멘' 출시 기념 티켓",
+    "when": "1/2 9:00~ 매진 시 종료",
+    "cond": "1회 결제 시 500엔 이상 구매 고객에게 1장",
+    "limit": "1인당 1장까지"
+   }
+  },
+  "d33e4c6ca9": {
+   "key": "bdcd4b3cd20f",
+   "en": {
+    "name": "Special 30th Anniversary Commemorative Ticket",
+    "when": "1st January, 9:30 am – until sold out",
+    "cond": "One ticket for every ¥500 spent on merchandise or food and drink within the venue",
+    "limit": "No limit on the number of copies distributed",
+    "extra": [
+     "From 3 January onwards, distribution will start from 10:00",
+     "*However, only for customers who have made purchases of £10.00 or more",
+     "(2 tickets for ¥1,000, 3 tickets for ¥1,500, not applicable for less than ¥1,000)"
+    ]
+   },
+   "zh-Hant": {
+    "name": "歡慶 30 週年特別紀念車票",
+    "when": "1月2日 9:30 起，售完為止",
+    "cond": "館內商品販售與餐飲每 500 日圓可獲得 1 張",
+    "limit": "發放數量無限制",
+    "extra": [
+     "1月3日起，上午 10:00 開始發放",
+     "※但僅限購買金額滿 1,000 日圓以上的顧客",
+     "（1000日圓可抽2張、1500日圓可抽3張、低於1000日圓不適用）"
+    ]
+   },
+   "ko": {
+    "name": "축·30주년 특별 기념 승차권",
+    "when": "1/2 9:30~ 매진 시 종료",
+    "cond": "관내 물품 판매·음식 500엔당 1장",
+    "limit": "배포 수량 제한 없음",
+    "extra": [
+     "1/3 이후에는 10:00부터 배포",
+     "※ 단, 최소 구매 가격 1,000엔 이상 구매하신 분",
+     "(1,000엔에 2장, 1,500엔에 3장, 1,000엔 미만은 대상 제외)"
+    ]
+   }
+  },
+  "37ed8233ed": {
+   "key": "cd51eabc6874",
+   "en": {
+    "name": "New Year Special Commemorative Ticket",
+    "when": "From 9:00 on 1 January until sold out",
+    "cond": "Only one free copy per customer visiting the store",
+    "limit": "One per person"
+   },
+   "zh-Hant": {
+    "name": "新春特別紀念車票",
+    "when": "1月2日 9:00 起，售完為止",
+    "cond": "每位蒞臨的顧客僅可免費領取一張",
+    "limit": "每人限領一張"
+   },
+   "ko": {
+    "name": "새해 특별 기념 승차권",
+    "when": "1/2 9:00~ 매진 시 종료",
+    "cond": "매장 방문 고객에게 1인 1매만 무료로 배포",
+    "limit": "1인 1장까지"
+   }
+  },
+  "06b5c142b4": {
+   "key": "88c6eac00c11",
+   "en": {
+    "name": "Special commemorative ticket for reaching 20,000",
+    "when": "1 January, from 8:30 am until sold out",
+    "cond": "For purchases of merchandise over £1000",
+    "limit": "One per person"
+   },
+   "zh-Hant": {
+    "name": "突破兩萬張特別紀念票券",
+    "when": "1月2日 8:30 起，售完為止",
+    "cond": "購買商品金額滿 1,000 日圓以上者",
+    "limit": "每人一張"
+   },
+   "ko": {
+    "name": "2만 번 돌파 특별 기념 승차권",
+    "when": "1/2 8:30~ 매진 시 종료",
+    "cond": "상품 1,000엔 이상 구매 고객",
+    "limit": "1인 1매"
+   }
+  },
+  "c66673cc7c": {
+   "key": "5539c53fa2ba",
+   "en": {
+    "name": "Special commemorative ticket",
+    "when": "From 9:00 on 1 January until sold out",
+    "cond": "1 point for every £5 spent",
+    "limit": "Unlimited number of copies for distribution"
+   },
+   "zh-Hant": {
+    "name": "特別紀念車票",
+    "when": "1月2日 9:00 起，售完為止",
+    "cond": "每消費 500 日圓可獲得 1 張",
+    "limit": "發放數量無上限"
+   },
+   "ko": {
+    "name": "특별 기념 승차권",
+    "when": "1/2 9:00~ 매진 시 종료",
+    "cond": "500엔 구매 시마다 1장",
+    "limit": "배포 수량 제한 없음"
+   }
+  },
+  "6093530eeb": {
+   "key": "00a3159461d4",
+   "en": {
+    "name": "New Year's Special Commemorative Ticket",
+    "when": "From 10:00 on 1 January until sold out",
+    "cond": "Distributed to paying visitors to the Otogui Museum",
+    "limit": "One per visitor",
+    "phone": "OK (No contact regarding reservations or holds)",
+    "extra": [
+     "* We do not distribute items to the representative for the number of people in the group."
+    ]
+   },
+   "zh-Hant": {
+    "name": "新春特別紀念車票",
+    "when": "1月2日 10:00 起，售完為止",
+    "cond": "發放給付費參觀音戲博物館的訪客",
+    "limit": "每位入館者一張",
+    "phone": "OK（無法聯絡以進行預約或保留）",
+    "extra": [
+     "※不會將份數發放給代表。"
+    ]
+   },
+   "ko": {
+    "name": "새해 특별 기념 승차권",
+    "when": "1/2 10:00~ 소진 시 종료",
+    "cond": "음희 뮤지엄 유료 입장객에게 배포",
+    "limit": "입장자 1명당 1장",
+    "phone": "OK(예약·보관 관련 연락 불가)",
+    "extra": [
+     "※ 대표자에게 인원수만큼 배포하지 않습니다."
+    ]
+   }
+  },
+  "32bd18e42f": {
+   "key": "54f1a7d1f20f",
+   "en": {
+    "name": "Celebrating 28 years since the station opened, thanks to you",
+    "when": "From 9:00 on 3 January until sold out",
+    "cond": "One per receipt for purchases of merchandise over £500",
+    "limit": "Up to 3 per person"
+   },
+   "zh-Hant": {
+    "name": "感謝大家，我們迎來了車站開業 28 週年紀念",
+    "when": "1月3日 9:00 起，售完為止",
+    "cond": "每張消費滿 500 日圓以上的商品銷售收據可獲得一張",
+    "limit": "每人最多 3 張"
+   },
+   "ko": {
+    "name": "덕분에 개업 28주년 기념",
+    "when": "1/3 9:00~ 매진 시 종료",
+    "cond": "상품 판매 500엔 이상 구매 영수증당 1장",
+    "limit": "1인당 3장까지"
+   }
+  },
+  "a2bd42e7c2": {
+   "key": "60958c2e8325",
+   "en": {
+    "name": "Hakusan Tedori River Geopark Reaccredited as a UNESCO Global Geopark",
+    "when": "From 9:00 on 4 January until sold out",
+    "cond": "One per purchase of £10 or more (only for those who want one)",
+    "limit": "-----"
+   },
+   "zh-Hant": {
+    "name": "白山手取川地質公園獲聯合國教科文組織世界地質公園重新認證",
+    "when": "1月4日 9:00 起，售完為止",
+    "cond": "每消費滿 1,000 日圓即可獲得 1 張（僅限有需要的顧客）",
+    "limit": "-----"
+   },
+   "ko": {
+    "name": "하쿠산 테도리강 지오파크 유네스코 세계지오파크 재인증",
+    "when": "1/4 9:00~ 매진 시 종료",
+    "cond": "1,000엔 이상 구매 시마다 1장(희망자에 한함)",
+    "limit": "-----"
+   }
+  },
+  "bfaf150ab6": {
+   "key": "b94114b9af37",
+   "en": {
+    "name": "Special commemorative ticket",
+    "when": "From 10:00 on 4 January until sold out",
+    "cond": "For those who ordered the Kawane Sencha and Black Tea Set (300 yen each)",
+    "limit": "Up to 10 per person",
+    "phone": "Not allowed (Stock check only is OK)"
+   },
+   "zh-Hant": {
+    "name": "特別紀念車票",
+    "when": "1月4日 10:00 起，售完為止",
+    "cond": "凡點川根煎茶與紅茶組合（各 300 日圓）的顧客",
+    "limit": "每人最多 10 張",
+    "phone": "NG（僅可確認庫存）"
+   },
+   "ko": {
+    "name": "특별 기념 승차권",
+    "when": "1/4 10:00~ 매진 시 종료",
+    "cond": "가와네 센차·홍차 세트(각 300엔)를 주문하신 분",
+    "limit": "1인당 최대 10장",
+    "phone": "NG(재고 확인만 OK)"
+   }
+  },
+  "586f246729": {
+   "key": "dbf4c5362353",
+   "en": {
+    "name": "Reiwa 9 New Year Special Commemorative Ticket",
+    "when": "1st January, 10:00 – until sold out",
+    "cond": "One per purchase of merchandise over ¥500",
+    "limit": "No limit on the number of copies distributed",
+    "phone": "OK (Enquiry for current number NG)"
+   },
+   "zh-Hant": {
+    "name": "令和 9 年新春特別紀念車票",
+    "when": "1月5日 10:00 起，售完為止",
+    "cond": "消費滿 500 日圓即可獲得一張",
+    "limit": "發放數量無上限",
+    "phone": "確定（目前編號的查詢不通過）"
+   },
+   "ko": {
+    "name": "2027년 새해 특별 기념 승차권",
+    "when": "1/5 10:00~ 매진 시 종료",
+    "cond": "상품 판매 500엔 이상 1장",
+    "limit": "배포 수량 제한 없음",
+    "phone": "OK(현재 번호의 문의 NG)"
+   }
+  },
+  "8684b0bbcd": {
+   "key": "520a898e3083",
+   "en": {
+    "name": "Special commemorative ticket for reaching 3 million visitors",
+    "when": "From 9:00 on 5 January until sold out",
+    "cond": "One ticket for those who spend over £1000 on merchandise, or one ticket for every five standard tickets purchased",
+    "limit": "Limit of one per person"
+   },
+   "zh-Hant": {
+    "name": "達成 300 萬人次入館的特別紀念票券",
+    "when": "1月5日 9:00 起，售完為止",
+    "cond": "購買超過 1,000 日圓的商品可獲得 1 張，或每 5 張普通券可獲得 1 張。",
+    "limit": "每人限領一張"
+   },
+   "ko": {
+    "name": "관람객 300만 명 달성 특별 기념 티켓",
+    "when": "1/5 9:00~ 매진 시 종료",
+    "cond": "굿즈 1,000엔 이상 구매 시 1장 또는 일반 티켓 5장당 1장",
+    "limit": "1인당 1장까지"
+   }
+  },
+  "4f7a4f0b4b": {
+   "key": "2e44b7296476",
+   "en": {
+    "name": "Nara-zuke Pickles Tour Commemorative Ticket",
+    "when": "From 9:00 on Friday, 8 January to 17:00 on Wednesday, 31 March",
+    "cond": "Please tell the receptionist, \"I watched the collaboration video!\"Please let them know.",
+    "limit": "Limited to one per person",
+    "extra": [
+     "[Distribution Location] Tourist Information Centre (Information Building)",
+     "* Distributed at the Management Office (1st floor of the Arts and Culture Experience Building) on closed days"
+    ]
+   },
+   "zh-Hant": {
+    "name": "奈良漬之旅紀念車票",
+    "when": "1月8日（星期五）9:00～3月31日（星期三）17:00",
+    "cond": "請告訴櫃檯人員：「我看了合作影片！」即可。",
+    "limit": "每人限領一張",
+    "extra": [
+     "【發放地點】觀光案內所（資訊發布大樓）",
+     "※休館日將在管理辦公室（藝術文化體驗館 1 樓）發放。"
+    ]
+   },
+   "ko": {
+    "name": "나라즈케 여행 기념 티켓",
+    "when": "1/8(금) 9:00~3/31(수) 17:00까지",
+    "cond": "접수 직원에게 \"콜라보 동영상을 봤어요!\"라고 말씀해 주세요.",
+    "limit": "1인당 1장까지",
+    "extra": [
+     "[배포 장소] 관광 안내소(정보 발신동)",
+     "※ 휴관일에는 관리 사무소(예술문화체험동 1층)에서 배포"
+    ]
+   }
+  },
+  "8b287dbeef": {
+   "key": "62ff28c175fa",
+   "en": {
+    "when": "Distribution only from 9–11 January (during business hours)",
+    "cond": "Customers who wish to purchase items totalling over £10.00, including standard tickets, at the 1st floor merchandise till",
+    "limit": "No limit on the number of copies distributed",
+    "extra": [
+     "[Roadside Station Name] Special Commemorative Ticket for Reaching 10,000 Visitors",
+     "*One voucher per transaction *Not applicable to restaurants on the 2nd floor",
+     "* One copy kept at the roadside station and 299 copies distributed",
+     "*There is no limit to the number of items distributed each day, so the promotion will end once they run out."
+    ]
+   },
+   "zh-Hant": {
+    "when": "僅於 1 月 9 日至 1 月 11 日期間發放（營業時間內）",
+    "cond": "希望在 1 樓商品販售櫃檯購買含普通票在內總額超過 1,000 日圓的商品者",
+    "limit": "無發放數量限制",
+    "extra": [
+     "【道路休息站名稱】突破一萬人次特別紀念票券",
+     "※每筆帳單發放一張 ※2樓餐廳不適用",
+     "※在公路休息站保留 1 張、分發 299 張",
+     "※每日發放數量沒有限制，發完為止。"
+    ]
+   },
+   "ko": {
+    "when": "1/9~1/11에만 배포(영업 시간 내)",
+    "cond": "1층 상품 판매 계산대에서 일반 티켓을 포함하여 1,000엔 이상 구매를 원하는 사람",
+    "limit": "배포 수량 제한 없음",
+    "extra": [
+     "【로드스테이션명】1만 번 돌파 특별 기념 티켓",
+     "※ 1회 결제당 1장 배포 ※ 2층 음식점은 대상에서 제외",
+     "※ 로드 스테이션에서 1장 보관・299장 배포",
+     "※1일 배포 수량 제한은 없으므로 소진 시 종료됩니다."
     ]
    }
   }
