@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A friend invited you to Collectabi</title>
+<meta name="description" content="Keep the tickets, goshuin and cards from your trips in Japan. Free to start, on iPhone.">
+<meta property="og:title" content="A friend invited you to Collectabi">
+<meta property="og:description" content="Keep the tickets, goshuin and cards from your trips in Japan. Free to start, on iPhone.">
+<meta property="og:image" content="https://toddd12345232.github.io/collectabi-data/icon-192.png">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="icon-192.png">
+<!-- Opened from a friend's link in Collectabi (☰ → Invite friends): invite.html?c=CODE. It only shows the code and two buttons;
+     nothing is saved or sent from this page. "Open Collectabi" gives the code to the app (collectabiapp://invite/CODE). -->
+<style>
+:root{--bg:#F4F2EE;--surface:#FFFFFF;--fg:#1D2320;--muted:#5C6661;--line:#DDDFDA;--accent:#7A2E2E;--on:#FFFFFF;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--bg:#121513;--surface:#1D2220;--fg:#ECEFED;--muted:#9AA39E;--line:#2C3330;--accent:#D98A80;--on:#17110F;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:460px;margin:0 auto;padding:44px 20px 56px;text-align:center}
+.icon{width:92px;height:92px;border-radius:21px;box-shadow:0 6px 20px rgba(0,0,0,.14)}
+h1{font:700 28px/1.2 "Hiragino Mincho ProN","Yu Mincho",Georgia,serif;margin:20px 0 8px;text-wrap:balance}
+p{margin:0 0 8px;color:var(--muted)}
+ol{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px;text-align:start}
+li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+li b{display:block;margin-bottom:10px}
+.btn{display:block;width:100%;min-height:52px;padding:13px 16px;border-radius:13px;border:1.5px solid var(--accent);background:var(--accent);color:var(--on);font:600 17px/1.4 inherit;font-family:inherit;text-align:center;text-decoration:none}
+.btn.second{background:transparent;color:var(--accent)}
+.code{font:700 27px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.16em;margin:26px 0 4px;color:var(--fg);user-select:all;-webkit-user-select:all}
+.small{font-size:14px} .small a{color:var(--accent)}
+@media (prefers-reduced-motion: no-preference){.icon{animation:pop .5s cubic-bezier(.3,1.5,.5,1) both}@keyframes pop{from{transform:scale(.7);opacity:0}}}
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon-192.png" alt="">
+  <h1 id="t">A friend invited you to Collectabi</h1>
+  <p id="s">Keep the tickets, goshuin and cards from your trips in Japan. Free to start, on iPhone.</p>
+  <ol>
+    <li><b id="a">1. Get the app</b><a class="btn" id="get" href="https://apps.apple.com/app/id6832139720">Get it on the App Store</a></li>
+    <li id="two"><b id="b">2. Come back here and open it, so your friend gets more free logs</b><a class="btn second" id="go" href="#">Open Collectabi</a></li>
+  </ol>
+  <div id="codeBox"><p class="code" id="code"></p><p class="small" id="h">Or type this code in the app, in your first 3 days: in the introduction, or under ☰ → Invite friends.</p></div>
+  <p class="small" style="margin-top:26px"><a href="privacy.html" id="p">Privacy Policy</a></p>
+</main>
+<script>
+const TEXT = {
+  "zh-Hant": {"t": "朋友邀請你使用 Collectabi", "s": "收好日本旅途中的紀念票、御朱印和卡片。iPhone 適用，免費開始。", "a": "1. 下載 App", "get": "在 App Store 下載", "b": "2. 回到這裡打開 App，讓你的朋友得到更多免費記錄", "go": "打開 Collectabi", "h": "或者在開始使用的頭 3 天內，在 App 輸入這個邀請碼：在使用介紹中，或到 ☰ → 邀請朋友。", "p": "私隱政策"},
+  "zh-Hans": {"t": "朋友邀请你使用 Collectabi", "s": "收好日本旅途中的纪念票、御朱印和卡片。iPhone 适用，免费开始。", "a": "1. 下载 App", "get": "在 App Store 下载", "b": "2. 回到这里打开 App，让你的朋友得到更多免费记录", "go": "打开 Collectabi", "h": "或者在开始使用的前 3 天内，在 App 输入这个邀请码：在使用介绍中，或到 ☰ → 邀请朋友。", "p": "隐私政策"},
+  "ja": {"t": "コレクタビへの招待が届いています", "s": "旅で集めた記念きっぷ、御朱印、カードを1冊に。iPhoneで、無料で始められます。", "a": "1. アプリを入手", "get": "App Storeで入手", "b": "2. このページに戻ってアプリを開くと、友だちが無料で記録できる数が増えます", "go": "コレクタビを開く", "h": "または、使い始めてから3日以内にアプリでこのコードを入力してください：最初の案内か、☰ → 友だちを招待。", "p": "プライバシーポリシー"},
+  "ko": {"t": "친구가 Collectabi에 초대했어요", "s": "일본 여행에서 모은 기념 티켓, 고슈인, 카드를 한곳에. iPhone에서 무료로 시작하세요.", "a": "1. 앱 받기", "get": "App Store에서 받기", "b": "2. 여기로 돌아와 앱을 열면 친구의 무료 기록이 늘어나요", "go": "Collectabi 열기", "h": "또는 사용을 시작한 지 3일 안에 앱에서 이 코드를 입력하세요: 처음 안내에서, 또는 ☰ → 친구 초대.", "p": "개인정보 처리방침"}
+};
+const lang = (() => { for (const l of navigator.languages || [navigator.language || "en"]){
+  if (/^zh/i.test(l)) return /hans|zh-(cn|sg|my)|^zh$/i.test(l) && !/hant/i.test(l) ? "zh-Hans" : "zh-Hant";
+  if (/^ja/i.test(l)) return "ja"; if (/^ko/i.test(l)) return "ko"; if (/^en/i.test(l)) return "en"; } return "en"; })();
+if (TEXT[lang]){ document.documentElement.lang = lang; document.title = TEXT[lang].t; for (const k in TEXT[lang]) document.getElementById(k).textContent = TEXT[lang][k]; }
+// only a real code (8 letters and numbers, without the ones that look alike) goes on
+const code = (new URLSearchParams(location.search).get("c") || "").toUpperCase();
+if (/^[A-HJKMNP-Z2-9]{8}$/.test(code)){ document.getElementById("code").textContent = code; document.getElementById("go").href = "collectabiapp://invite/" + code; }
+else { document.getElementById("two").remove(); document.getElementById("codeBox").remove(); }
+</script>
+</body>
+</html>
